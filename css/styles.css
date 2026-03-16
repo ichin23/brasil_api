@@ -1,0 +1,114 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    display: flex;
+    font-family: 'Roboto';
+}
+
+header{
+    width: 100vw;
+    max-width: none;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header #menu-header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    padding: 20px;
+}
+
+header > div > span{
+    display: block;
+}
+
+header #menu-links{
+    padding: 20px;
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: white;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.4);
+    transition: all .25s;
+}
+
+header a{
+    width: 100%;
+    height: 40px;
+    color: blue;
+    text-decoration: none;
+    border-radius: 12px;
+    line-height: 40px;
+    padding: 0px 8px;
+    transition: all .15s;
+}
+
+header a:hover{
+    background-color: blue;
+    color: white;
+}
+
+section {
+    display: none;
+    margin-top: 80px;
+    padding: 20px;
+    width: 100%;
+}
+
+section:target{
+    display: flex;
+}
+
+.hide{
+    height: 0px;
+    display: none !important;
+}
+
+@media (min-width: 572px){
+    header{
+        max-width: 250px;
+        position: sticky;
+    }
+
+    header span{
+        display: none;
+    }
+
+   header  #menu-links{
+        box-shadow: none;
+    }
+}
+
+.taxasSec{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.taxa{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    border: 1px solid black;
+    border-radius: 12px;
+}
+
+.taxa h4{
+    font-size: 30px;
+}
+
+.taxa h6{
+    font-size: 20px;
+}
