@@ -17,13 +17,82 @@
             <span class="material-symbols-outlined">menu</span>
         </div>
         <div id="menu-links" class="hide">
-            <a href="#cep">CEP</a>
-            <a href="#ddd">DDD</a>
-            <a href="#cnpj">CNPJ</a>
-            <a href="#feriados">Feriados</a>
-            <a href="#taxas">Taxas</a>
+            <a href="#cep" class="menu-item">CEP</a>
+            <a href="#ddd" class="menu-item">DDD</a>
+            <a href="#cnpj" class="menu-item">CNPJ</a>
+            <a href="#feriados" class="menu-item">Feriados</a>
+            <a href="#taxas" class="menu-item">Taxas</a>
         </div>
     </header>
+
+    <section id="cep">
+        <form>
+            <div>
+                <input placeholder="CEP" type="number" id="inputCEP">
+                <input placeholder="Rua" id="inputRua">
+                <input placeholder="Bairro" id="inputBairro">
+                <input placeholder="Cidade" id="inputCidade">
+                <input placeholder="Estado" id="inputEstado">
+                <input placeholder="Número" id="inputNumero">
+                <input placeholder="Complemento" id="inputComplemento">
+            </div>
+            <button type='submit'>Enviar</button>
+        </form>
+    </section>
+
+    <section id="ddd">
+        <div id="dddContent">
+            
+            <label for="dddInput">DDD (11 - 99)</label>
+            <input type="number" id="dddInput" name="ddd" min="1" maxlength="99">
+
+            <div id="dddSec">
+
+            </div>
+        </div>
+    </section>
+
+    <section id="cnpj">
+        <div id="cnpjContent">
+            
+            <label for="cnpjInput" id="cnpjLabel">CNPJ (11 - 99)</label>
+            <input type="text" id="cnpjInput" name="cnpj" min="1" maxlength="99">
+
+            <div id="cnpjSec">
+                <p><b>Razão Social: </b><span class="razaoSocial"></span></p>
+                <p><b>Nome Fantasia </b><span class="nomeFantasia"></span></p>
+                <p><b>Porte: </b><span class="porte"></span></p>
+                <p><b>Localidade: </b><span class="localidade"></span></p>
+                <p><b>Natureza Jurídica: </b><span class="naturezaJuridica"></span></p>
+                <p><b>CNAE Fiscal Descrição: </b><span class="cnaeFiscalDescricao"></span></p>
+                <p><b>Data Início: </b><span class="dataInicio"></span></p>
+                <p><b>Situação Cadastral: </b><span class="situacaoCadastral"></span></p>
+                <p><b>Motivo: </b><span class="motivoSitCad"></span></p>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="feriados">
+        <div id="feriadosContent">
+            
+            <label for="feriadoYear">Ano (1900 - 2199)</label>
+            <form id="formFeriados">
+                <input type="number" id="feriadoYear" name="ano" min="2000" maxlength="4">
+                <button type="submit">Buscar</button>
+            </form>
+            <template id="feriadoTemp">    
+                <article class="feriado">
+                    <h4 class="feriado-data"></h4>
+                    <span class="feriado-title"></span>
+                </article>
+            </template>
+
+            <div id="feriadosSec">
+
+            </div>
+        </div>
+    </section>
 
     <section id="taxas">
         <template id="taxaTemplate">
@@ -37,19 +106,10 @@
         </div>
     </section>
 
-    <section id="feriados">
-        <label for="feriadoYear">Ano (1900 - 2199)</label>
-        <input type="number" id="feriadoYear" min="2000" maxlength="4">
-        <template id="feriadoTemp">    
-            <article class="feriado">
-                <h4 class="feriado-data"></h4>
-                <span class="feriado-title"></span>
-            </article>
-        </template>
-
-        <div id="feriadosSec">
-        </div>
-    </section>
+    
     <script src="js/scripts.js"></script>
+    <script src="js/formEndereco.js"></script>
+    <script src="js/ddd.js"></script>
+    <script src="js/cnpj.js"></script>
 </body>
 </html>

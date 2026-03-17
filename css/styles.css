@@ -54,7 +54,7 @@ header a{
     transition: all .15s;
 }
 
-header a:hover{
+header a:hover, header a.active{
     background-color: blue;
     color: white;
 }
@@ -90,6 +90,37 @@ section:target{
     }
 }
 
+#cep form{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+#cep form div{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+#cep input{
+    width: 90%;
+}
+#ddd{
+    width: 100%;
+}
+
+#dddContent, #cnpjContent{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+
 .taxasSec{
     width: 100%;
     display: flex;
@@ -111,4 +142,69 @@ section:target{
 
 .taxa h6{
     font-size: 20px;
+}
+
+#feriadosContent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#feriados form{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    padding: 20px 10px
+}
+
+#feriados label{
+    font-size: 20px;
+    font-weight: 800;
+}
+
+input, select{
+    height: 40px;
+    border-radius: 12px;
+    border: 2px solid black;
+    outline: none;
+    padding: 2px 8px;
+}
+
+button{
+    background-color: blue;
+    border: 0;
+    padding: 8px 20px;
+    color: white;
+    border-radius: 12px;
+    max-width: 300px;
+}
+
+#feriadosSec div{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#feriados .feriado{
+    padding: 8px 20px;
+    border: 1px dotted green;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+@media (min-width: 572px) {
+    #feriados form{
+        flex-direction: row;
+    }
+
+    input{
+        width: 20%;
+    }
+
+    #feriadosSec div{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+
 }
